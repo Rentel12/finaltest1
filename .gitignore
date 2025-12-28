@@ -1,0 +1,20 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+.idea/
+target/
+
+# Spring Boot
+build/
+*.properties (если секретные)
+
+# Database
+*.sql (если не миграции)
+
+# Logs
+*.log
+# Project exclude paths
+/.gradle/
